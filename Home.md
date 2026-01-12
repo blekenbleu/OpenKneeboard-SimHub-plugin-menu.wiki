@@ -1,0 +1,6 @@
+# Welcome to the OpenKneeboard-SimHub-plugin-menu wiki!
+This SimHub plugin evolved from [JSONio](https://github.com/blekenbleu/JSONio)
+- an arbitrary set of properties, configured in [`NCalcScripts/OKSHpm.ini`](https://github.com/blekenbleu/OpenKneeboard-SimHub-plugin-menu/blob/main/NCalcScripts/OKSHpm.ini)
+   - values modified using events or MIDI CCs
+- these property values used to control e.g. [ShakeIt effects](https://github.com/SHWotever/SimHub/wiki/ShakeIt-V3-Effects-configuration/76829a6d87b6ba1be4d4ec79dbe9b039104b4365)
+
