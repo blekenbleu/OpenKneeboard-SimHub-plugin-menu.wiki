@@ -6,4 +6,4 @@ This SimHub plugin evolved from [JSONio](https://github.com/blekenbleu/JSONio)
 - In addition to using its plugin menu, [OKSHmenu property values can be monitored by a web browser](http://localhost:8765/). 
    - [another SimHub plugin serving over TCP](https://github.com/pre-martin/SimHubPropertyServer)
 
-- Ctrl+hift+J to debug the web page in Windows Chrome browser.
+- Ctrl+Shift+J to debug the web page in Windows Chrome browser.
