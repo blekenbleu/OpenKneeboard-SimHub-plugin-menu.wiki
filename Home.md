@@ -1,4 +1,4 @@
-# Welcome to the OpenKneeboard-SimHub-plugin-menu wiki!
+# Welcome to the SimHub-Remote-menu wiki!
 This SimHub plugin evolved from [JSONio](https://github.com/blekenbleu/JSONio)
 - an arbitrary set of properties, configured in [`NCalcScripts/OKSHpm.ini`](https://github.com/blekenbleu/OpenKneeboard-SimHub-plugin-menu/blob/main/NCalcScripts/OKSHpm.ini)
    - values modified using events or MIDI CCs
